@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжковий Рай</title>
+  <style>
+    /* ======== Загальні стилі ======== */
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #333;
+      background-color: #f7f7f7;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+    }
+
+    a {
+      color: #f7f7f7;
+      text-decoration: none;
+    }
+
+    /* ======== Головна секція ======== */
+    .section-main {
+      background-color: #3e5c41;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .section-main-logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .section-main-title {
+      font-size: 48px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .section-main-subtitle {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .section-main-button {
+      background-color: #f0f0f0;
+      color: #3e5c41;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .section-main-button:hover {
+      background-color: #d9d9d9;
+    }
+
+    /* ======== Друга секція ======== */
+    .second-section {
+      background-color: #f1f2f3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 60px 20px;
+      flex-wrap: wrap;
+    }
+
+    .second-section-img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .second-section-info {
+      max-width: 400px;
+    }
+
+    .second-section-name {
+      font-size: 18px;
+      color: #555;
+    }
+
+    .second-section-name2 {
+      font-weight: bold;
+      color: #3e5c41;
+    }
+
+    /* ======== Третя секція (книги) ======== */
+    .third-section {
+      background-color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .section-subtitle {
+      color: #3e5c41;
+      font-size: 18px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 50px;
+    }
+
+    .third-section-books {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .third-section-book {
+      width: 200px;
+      background-color: #f7f7f7;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .third-section-book:hover {
+      transform: translateY(-5px);
+    }
+
+    .book-img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .book-title {
+      font-size: 18px;
+      color: #333;
+      margin: 10px 0 5px;
+    }
+
+    .book-author {
+      font-size: 14px;
+      color: #666;
+      margin: 0;
+    }
+
+    .book-price {
+      font-size: 16px;
+      color: #3e5c41;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* ======== Підвал (footer) ======== */
+    .footer {
+      background-color: #2e4531;
+      color: white;
+      text-align: center;
+      padding: 60px 20px 20px 20px;
+    }
+
+    .footer-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .footer-subtitle {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .footer-info {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .footer-rights {
+      font-size: 13px;
+      color: #cccccc;
+    }
+
+    /* ======== Форма підписки ======== */
+    .footer-form {
+      background-color: #2e4531;
+      text-align: center;
+      padding: 30px 20px 60px 20px;
+    }
+
+    .form-title {
+      color: white;
+      font-size: 16px;
+      margin: 10px 0 5px;
+    }
+
+    .form-input {
+      width: 300px;
+      max-width: 90%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    .footer-button {
+      background-color: #4d7251;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .footer-button:hover {
+      background-color: #6b8e6c;
+    }
+
+    @media (max-width: 768px) {
+      .second-section {
+        flex-direction: column;
+        text-align: center;
+      }
+      .second-section-img {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Головна секція -->
+  <main class="section-main">
+    <img class="section-main-logo" src="завантаження.png" alt="логотип">
+    <h1 class="section-main-title">Книжковий Рай</h1>
+    <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+    <button class="section-main-button" type="button">Дізнатися більше</button>
+  </main>
+
+  <!-- Друга секція -->
+  <section class="second-section">
+    <img src="завантаження (1).jfif" alt="зображення бібліотеки" class="second-section-img">
+    <div class="second-section-info">
+      <p class="second-section-name">
+        <span class="second-section-name2">ІВАН ІВАНЕНКО</span> – Засновник Книжкового Раю
+      </p>
+    </div>
+  </section>
+
+  <!-- Третя секція -->
+  <section class="third-section">
+    <h3 class="section-subtitle">РЕКОМЕНДОВАНІ КНИГИ</h3>
+    <h3 class="section-title">Наша колекція</h3>
+    <div class="third-section-books">
+
+      <div class="third-section-book">
+        <img src="1.jfif" alt="книга 1" class="book-img">
+        <h4 class="book-title">Таємничий острів</h4>
+        <p class="book-author">Жюль Верн</p>
+        <p class="book-price">150 грн</p>
+      </div>
+
+      <div class="third-section-book">
+        <img src="2.jfif" alt="книга 2" class="book-img">
+        <h4 class="book-title">Майстер і Маргарита</h4>
+        <p class="book-author">Михайло Булгаков</p>
+        <p class="book-price">185 грн</p>
+      </div>
+
+      <div class="third-section-book">
+        <img src="3.jfif" alt="книга 3" class="book-img">
+        <h4 class="book-title">1984</h4>
+        <p class="book-author">Джордж Орвелл</p>
+        <p class="book-price">170 грн</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Підвал сайту -->
+  <footer class="footer">
+    <h3 class="footer-title">КНИЖКОВИЙ РАЙ</h3>
+    <p class="footer-subtitle">
+      Приєднуйтесь до нашої спільноти та дізнавайтеся про найновіші книги та ексклюзивні пропозиції!
+    </p>
+    <p class="footer-info">
+      Адреса: м. Київ, вул. Незалежності, 23 <br>
+      Телефон: <a href="tel:+380123456789">+380 (123) 456-78-9</a> <br>
+      Email: <a href="mailto:info@bookparadise.ua">info@bookparadise.ua</a>
+    </p>
+    <p class="footer-rights">
+      © 2025 Книжковий Рай. Усі права захищено.
+    </p>
+  </footer>
+
+  <form action="" class="footer-form">
+    <p class="form-title">Ім’я</p>
+    <input type="text" id="name" class="form-input" placeholder="Введіть ваше ім’я">
+
+    <p class="form-title">Електронна пошта</p>
+    <input type="email" id="email" class="form-input" placeholder="example@gmail.com">
+
+    <p class="form-title">Телефон</p>
+    <input type="tel" id="phone" class="form-input" placeholder="+380">
+
+    <button class="footer-button" type="submit">Підписатися</button>
+  </form>
+
+</body>
+</html>
